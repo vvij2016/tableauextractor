@@ -1,0 +1,131 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  background: #f0f4f8;
+  color: #1a1a2e;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #1a1f36 0%, #1a6bbf 100%);
+  color: white;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.logo-t {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #e55a2b;
+  color: white;
+  font-weight: 900;
+  font-size: 1.1rem;
+  border-radius: 6px;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.app-main {
+  flex: 1;
+  padding: 32px 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Upload section */
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 24px;
+  gap: 24px;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 800;
+  text-align: center;
+  color: #1a1a2e;
+}
+
+.hero-sub {
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  max-width: 540px;
+  line-height: 1.6;
+}
+
+.hero-sub code {
+  background: #e8f0fe;
+  color: #1a6bbf;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+
+/* Results section */
+.results-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.results-top {
+  margin-bottom: 4px;
+}
+
+.upload-another {
+  align-self: flex-start;
+  padding: 8px 18px;
+  background: transparent;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  color: #555;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.upload-another:hover {
+  border-color: #4a90d9;
+  color: #4a90d9;
+}
