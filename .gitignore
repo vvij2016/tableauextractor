@@ -4,6 +4,13 @@
 .LSOverride
 ._*
 
+# Tableau temp/lock files
+*.twbr
+.~*.twbr
+
+# Office temp files (Excel lock files)
+~$*
+
 # Python
 .venv/
 venv/
