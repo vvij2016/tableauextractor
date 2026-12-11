@@ -76,7 +76,7 @@ def export_to_excel(metadata: WorkbookMetadata, output_dir: str) -> str:
             ", ".join(ds.source_tables),
         ])
     _write_sheet(wb, "Datasources", "tbl_Datasources",
-        ["datasource_id", "datasource_caption", "connection_type",
+        ["datasource_name", "datasource_caption", "connection_type",
          "connection_file", "connection_server", "connection_dbname", "source_tables"],
         ds_rows
     )
