@@ -14,10 +14,8 @@ router = APIRouter()
 async def export_excel(file_id: str):
     metadata = get_metadata(file_id)
 
-    export_path = Path(settings.export_dir) / f"{file_id}.xlsx"
-    if not export_path.exists():
-        Path(settings.export_dir).mkdir(parents=True, exist_ok=True)
-        export_to_excel(metadata, settings.export_dir)
+    Path(settings.export_dir).mkdir(parents=True, exist_ok=True)
+    export_path = Path(export_to_excel(metadata, settings.export_dir))
 
     if not export_path.exists():
         raise HTTPException(status_code=500, detail="Failed to generate Excel file")
